@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LUMEN Photography</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+    
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#12000014;
+color:#111;
+line-height:1.6;
+}
+
+img{
+width:100%;
+display:block;
+}
+
+.container{
+width:min(1200px,90%);
+margin:auto;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,.92);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.nav-wrapper{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+font-size:1.4rem;
+font-weight:700;
+letter-spacing:4px;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#111;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding-top:80px;
+}
+
+.hero-content h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(4rem,10vw,9rem);
+line-height:.9;
+margin-bottom:30px;
+}
+
+.hero-content p{
+font-size:1.2rem;
+color:#555;
+margin-bottom:35px;
+}
+
+.hero-btn{
+display:inline-block;
+padding:16px 35px;
+background:#111;
+color:#fff;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.hero-btn:hover{
+transform:translateY(-3px);
+}
+
+.hero-image{
+margin-top:70px;
+}
+
+.hero-image img{
+height:75vh;
+object-fit:cover;
+border-radius:20px;
+}
+
+/* SECTION */
+
+section{
+padding:100px 0;
+}
+
+.section-title{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+margin-bottom:60px;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.about img{
+border-radius:20px;
+height:600px;
+object-fit:cover;
+}
+
+.about h2{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.about p{
+color:#666;
+margin-bottom:30px;
+}
+
+.stats{
+display:flex;
+gap:40px;
+}
+
+.stat h3{
+font-size:2.5rem;
+}
+
+.stat p{
+color:#777;
+}
+
+/* GALLERY */
+
+.gallery{
+column-count:3;
+column-gap:20px;
+}
+
+.gallery img{
+margin-bottom:20px;
+border-radius:18px;
+transition:.4s;
+cursor:pointer;
+}
+
+.gallery img:hover{
+transform:translateY(-8px);
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.testimonial{
+padding:30px;
+border:1px solid #eee;
+border-radius:20px;
+}
+
+.testimonial p{
+margin-bottom:20px;
+font-style:italic;
+}
+
+/* CONTACT */
+
+.contact{
+background:#111;
+color:#fff;
+border-radius:30px;
+padding:70px;
+text-align:center;
+}
+
+.contact h2{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.contact p{
+color:#ccc;
+margin-bottom:40px;
+}
+
+form{
+max-width:700px;
+margin:auto;
+display:grid;
+gap:15px;
+}
+
+input,
+select,
+textarea{
+padding:18px;
+border:none;
+border-radius:12px;
+font-family:inherit;
+}
+
+textarea{
+height:150px;
+resize:none;
+}
+
+button{
+padding:18px;
+background:#fff;
+border:none;
+border-radius:12px;
+font-weight:600;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+padding:40px;
+text-align:center;
+color:#777;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.gallery{
+column-count:1;
+}
+
+.testimonials{
+grid-template-columns:1fr;
+}
+
+.nav-links{
+display:none;
+}
+
+.contact{
+padding:40px 25px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="container nav-wrapper">
+
+<div class="logo">LUMEN</div>
+
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#gallery">Portfolio</a>
+<a href="#contact">Contact</a>
+</div>
+
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="hero-content">
+
+<h1>
+CAPTURING<br>
+LIGHT &<br>
+STORIES
+</h1>
+
+<p>
+Fashion • Weddings • Editorial Photography
+</p>
+
+<a href="#gallery" class="hero-btn">
+View Portfolio
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1600&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="container about">
+
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1200&auto=format&fit=crop">
+
+<div>
+
+<h2>Stories Told Through Light.</h2>
+
+<p>
+For over a decade, LUMEN has documented weddings,
+editorial campaigns and intimate moments around the world.
+Each frame is crafted to preserve emotion, atmosphere and timeless beauty.
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<h3>10+</h3>
+<p>Years</p>
+</div>
+
+<div class="stat">
+<h3>500+</h3>
+<p>Projects</p>
+</div>
+
+<div class="stat">
+<h3>25+</h3>
+<p>Countries</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<div class="container">
+
+<h2 class="section-title">
+Selected Work
+</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">
+Client Stories
+</h2>
+
+<div class="testimonials">
+
+<div class="testimonial">
+<p>
+"Every image felt like a scene from a movie.
+Absolutely unforgettable."
+</p>
+<strong>Sarah & James</strong>
+</div>
+
+<div class="testimonial">
+<p>
+"Our campaign looked incredible.
+The creative direction was exceptional."
+</p>
+<strong>Moda Studio</strong>
+</div>
+
+<div class="testimonial">
+<p>
+"LUMEN captured moments we didn't even know happened."
+</p>
+<strong>Ananya Kapoor</strong>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="container">
+
+<div class="contact">
+
+<h2>
+Let's Create Something Timeless
+</h2>
+
+<p>
+Tell me about your project.
+I'd love to hear your vision.
+</p>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email Address">
+
+<select>
+<option>Wedding Photography</option>
+<option>Fashion Photography</option>
+<option>Editorial Photography</option>
+<option>Commercial Photography</option>
+</select>
+
+<textarea placeholder="Tell me about your project"></textarea>
+
+<button>
+Send Inquiry
+</button>
+
+</form>
+
+<p id="successMessage"
+style="display:none;margin-top:20px;color:white;font-weight:600;">
+✅ Application received. We'll contact you within 24 hours.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 LUMEN Photography. All Rights Reserved.
+</footer>
+
+<script>
+
+const form = document.querySelector("form");
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    document
+        .getElementById("successMessage")
+        .style.display = "block";
+
+    form.reset();
+
+});
+
+</script>
+
+</body>
+</html>
